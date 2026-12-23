@@ -1,9 +1,13 @@
-[gd_scene load_steps=3 format=3]
+[gd_scene load_steps=6 format=3]
 
 [ext_resource type="Script" path="res://DEBUG/debug_root.gd" id="1"]
 [ext_resource type="PackedScene" path="res://DEBUG/debug_text_overlay.tscn" id="2"]
+[ext_resource type="Script" path="res://scripts/core/game.gd" id="3"]
+[ext_resource type="Script" path="res://ui/menus/screen_stack.gd" id="4"]
+[ext_resource type="Script" path="res://DEBUG/debug_actions.gd" id="5"]
 
 [node name="Game" type="Node"]
+script = ExtResource("3")
 
 [node name="Systems" type="Node" parent="."]
 
@@ -39,6 +43,18 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
+[node name="MenuLayer" type="CanvasLayer" parent="."]
+layer = 15
+
+[node name="MenuRoot" type="Control" parent="MenuLayer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
 [node name="PauseLayer" type="CanvasLayer" parent="."]
 process_mode = 3
 layer = 20
@@ -51,6 +67,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
+script = ExtResource("4")
 
 [node name="TransitionLayer" type="CanvasLayer" parent="."]
 process_mode = 3
@@ -84,7 +101,6 @@ script = ExtResource("1")
 layout_mode = 1
 
 [node name="Panel" type="Panel" parent="DebugLayer/DebugRoot"]
-visible = false
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
@@ -95,7 +111,7 @@ offset_right = -8.0
 offset_bottom = 248.0
 grow_horizontal = 0
 
-[node name="VBoxContainer" type="VBoxContainer" parent="DebugLayer/DebugRoot/Panel"]
+[node name="VBoxContainer" type="VBoxContainer" parent="DebugLayer/DebugRoot/Panel" node_paths=PackedStringArray("game")]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -106,3 +122,5 @@ offset_right = -8.0
 offset_bottom = -8.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("5")
+game = NodePath("../../../..")

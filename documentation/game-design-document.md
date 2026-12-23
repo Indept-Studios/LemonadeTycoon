@@ -39,6 +39,8 @@ Klicken → Geld → Ausbau → mehr Einnahmen pro Sekunde → Wetter und Preis 
 - **Wetter** (`Rain`, `Cloudy`, `Sunny`, `Heatwave`): bestimmt die Nachfrage. Das Wetter von morgen wird angezeigt.
 - **Becherpreis** (`Low`, `Normal`, `High`): Bei Regen lohnt sich der niedrige, bei Hitze der hohe, sonst der normale Preis.
 
+Medaillen: Bronze ab 5.000 $, Silber ab 50.000 $, Gold ab 400.000 $. In der Simulation erreicht reines Zuschauen etwa 4.000 $, lockeres Spielen 7.000–10.000 $ und aktives, planvolles Spielen 450.000–830.000 $.
+
 Alle Zahlen stehen in `scripts/core/stand_balance.gd`. `tools/simulate_balance.gd` spielt die Partie mit verschiedenen Spielweisen durch.
 
 ## Oberfläche

@@ -65,3 +65,15 @@ func _migrate(document: Dictionary) -> Dictionary:
 		push_error("Save version %d is newer than this game supports." % version)
 		return {}
 	return document["state"]
+
+
+func has_slot(slot: int) -> bool:
+	var path := _get_path(slot)
+	return FileAccess.file_exists(path) or FileAccess.file_exists(path + ".bak")
+
+
+func delete_slot(slot: int) -> void:
+	for suffix: String in [".bak", ""]:
+		var path := _get_path(slot) + suffix
+		if FileAccess.file_exists(path):
+			DirAccess.remove_absolute(path)

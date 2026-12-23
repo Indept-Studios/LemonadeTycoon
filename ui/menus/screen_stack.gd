@@ -1,6 +1,8 @@
 class_name ScreenStack
 extends Control
 
+signal opened
+signal closing_last
 signal emptied
 
 var _screens: Array[Control] = []
@@ -17,8 +19,9 @@ func open(screen: Control, first_focus: Control) -> void:
 		_screens.back().hide()
 	_screens.append(screen)
 	add_child(screen)
-	first_focus.grab_focus()
 	get_tree().paused = true
+	opened.emit()
+	first_focus.grab_focus()
 
 
 func close_top() -> void:
@@ -27,12 +30,23 @@ func close_top() -> void:
 	var screen: Control = _screens.pop_back()
 	remove_child(screen)
 	screen.queue_free()
-	if not _screens.is_empty():
+	if _screens.is_empty():
+		closing_last.emit()
+	else:
 		_screens.back().show()
 	_restore_focus()
 	if _screens.is_empty():
 		get_tree().paused = false
 		emptied.emit()
+
+
+func close_all() -> void:
+	while not _screens.is_empty():
+		close_top()
+
+
+func is_empty() -> bool:
+	return _screens.is_empty()
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -43,5 +57,5 @@ func _unhandled_input(event: InputEvent) -> void:
 
 func _restore_focus() -> void:
 	var focus_target: Variant = _previous_focus.pop_back()
-	if is_instance_valid(focus_target) and (focus_target as Control).is_inside_tree():
+	if is_instance_valid(focus_target) and (focus_target as Control).is_visible_in_tree():
 		(focus_target as Control).grab_focus()

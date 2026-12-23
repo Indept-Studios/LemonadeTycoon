@@ -4,18 +4,13 @@ extends RefCounted
 signal setting_changed(key: StringName, value: Variant)
 
 const SECTION: String = "settings"
+const LOCALES: Array[String] = ["en", "de"]
 const DEFAULTS: Dictionary[StringName, Variant] = {
-	&"locale": "en",
-	&"volume_master": 1.0,
-	&"volume_music": 0.8,
-	&"volume_sfx": 1.0,
-	&"volume_voice": 1.0,
-	&"fullscreen": true,
-	&"vsync": true,
+	&"locale": "",
+	&"volume": 0.8,
+	&"fullscreen": false,
 	&"text_scale": 1.0,
-	&"screen_shake": 1.0,
-	&"reduce_flashes": false,
-	&"subtitles": true,
+	&"reduce_motion": false,
 }
 
 var _path: String
@@ -42,3 +37,14 @@ func set_setting(key: StringName, value: Variant) -> Error:
 	_config.set_value(SECTION, key, value)
 	setting_changed.emit(key, value)
 	return _config.save(_path)
+
+
+func get_locale() -> String:
+	var locale: String = get_setting(&"locale")
+	if locale in LOCALES:
+		return locale
+	return "de" if OS.get_locale_language() == "de" else "en"
+
+
+func get_text_scale() -> float:
+	return clampf(get_setting(&"text_scale"), 1.0, 1.5)
