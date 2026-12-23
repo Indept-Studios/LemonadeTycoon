@@ -2,8 +2,8 @@
 
 - **Project:** Lemonade Tycoon 0.1.0 (working title)
 - **Engine:** Godot 4.7.2 stable, Compatibility renderer
-- **Phase:** Playable prototype, waiting for user approval
-- **Branch waiting for approval:** `feature/playable-prototype`
+- **Phase:** Playable prototype, approved by the user on 2026-12-23
+- **Current branch:** `develop`; no branch is waiting for approval
 
 | System | Status |
 |---|---|
@@ -32,4 +32,4 @@
 
 ## Next step
 
-User tests the branch and approves it or requests changes.
+To be decided with the user, for example a Windows export or music.
