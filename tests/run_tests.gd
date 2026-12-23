@@ -44,7 +44,10 @@ func _initialize() -> void:
 
 
 func _run_all() -> void:
+	var selected := OS.get_cmdline_user_args()
 	for file_name in DirAccess.get_files_at(TEST_DIRECTORY):
+		if not selected.is_empty() and file_name not in selected:
+			continue
 		if file_name.begins_with("test_") and file_name.ends_with(".gd"):
 			await _run_file(TEST_DIRECTORY.path_join(file_name))
 	print("RESULT: %d passed, %d failed" % [_passed, _failed])
