@@ -1,0 +1,89 @@
+keys,en,de
+GAME_TITLE,Lemonade Tycoon,Lemonade Tycoon
+MENU_TAGLINE,"One stand. 30 days. Make it count!","Ein Stand. 30 Tage. Mach was draus!"
+MENU_CONTINUE,Continue,Fortsetzen
+MENU_NEW_GAME,New game,Neues Spiel
+MENU_SETTINGS,Settings,Einstellungen
+MENU_CREDITS,Credits,Mitwirkende
+MENU_QUIT,Quit,Beenden
+MENU_BACK,Back,Zurück
+MENU_RECORD,"Your record: {money}","Dein Rekord: {money}"
+NEW_GAME_TITLE,Start a new game?,Neues Spiel starten?
+NEW_GAME_WARNING,Your current game will be replaced.,Dein aktueller Spielstand wird ersetzt.
+SAVE_DAMAGED_TITLE,Saved game is damaged,Spielstand beschädigt
+SAVE_DAMAGED_TEXT,The saved game could not be loaded. You can start a new game.,Der Spielstand konnte nicht geladen werden. Du kannst ein neues Spiel starten.
+SAVE_FAILED_TEXT,The game could not be saved.,Das Spiel konnte nicht gespeichert werden.
+MENU_OK,OK,OK
+MENU_CANCEL,Cancel,Abbrechen
+PAUSE_TITLE,Paused,Pause
+PAUSE_RESUME,Resume,Weiterspielen
+PAUSE_MAIN_MENU,Save and go to main menu,Speichern und zum Hauptmenü
+SETTINGS_LANGUAGE,Language,Sprache
+SETTINGS_VOLUME,Volume,Lautstärke
+SETTINGS_TEXT_SIZE,Text size,Textgröße
+SETTINGS_FULLSCREEN,Fullscreen,Vollbild
+SETTINGS_REDUCE_MOTION,Reduce motion,Weniger Bewegung
+CREDITS_TEXT,"Developed by Indept-Studios
+Art and sound generated in code
+Made with Godot Engine (MIT license)
+godotengine.org/license","Entwickelt von Indept-Studios
+Grafik und Sound im Code erzeugt
+Erstellt mit der Godot Engine (MIT-Lizenz)
+godotengine.org/license"
+MONEY_FORMAT,${amount},{amount} $
+DECIMAL_SEPARATOR,.,","
+NUMBER_THOUSAND,{number}K,{number} Tsd.
+NUMBER_MILLION,{number}M,{number} Mio.
+NUMBER_BILLION,{number}B,{number} Mrd.
+HUD_PER_SECOND,"{money} per second","{money} pro Sekunde"
+HUD_DAY,"Day {day} of {total}","Tag {day} von {total}"
+HUD_TODAY,"Today: {weather}","Heute: {weather}"
+HUD_TOMORROW,"Tomorrow: {weather}","Morgen: {weather}"
+HUD_LAST_DAY,Last day!,Letzter Tag!
+HUD_MENU,Menu,Menü
+HUD_SERVE,"Sell lemonade (+{money})","Limonade verkaufen (+{money})"
+HUD_SERVE_HINT,"Click or hold – also on the stand itself, or with the key {key}","Klicken oder halten – auch direkt am Stand oder mit der Taste {key}"
+HUD_PRICE,"Cup price: {money}","Becherpreis: {money}"
+HUD_DEMAND,"Demand: {percent} %","Nachfrage: {percent} %"
+HUD_UPGRADES,Expand your stand,Stand ausbauen
+HUD_MAXED,Max.,Max.
+HUD_MISSING,"You still need {money}.","Dir fehlen noch {money}."
+HUD_DAY_RESULT,"Day {day}: {money} earned","Tag {day}: {money} eingenommen"
+PRICE_LOW,Low,Niedrig
+PRICE_NORMAL,Normal,Normal
+PRICE_HIGH,High,Hoch
+PRICE_HINT,"Rain: people are stingy. Heatwave: they pay almost anything.","Bei Regen sind die Leute knausrig. Bei Hitze zahlen sie fast alles."
+WEATHER_RAIN,Rain,Regen
+WEATHER_CLOUDY,Cloudy,Bewölkt
+WEATHER_SUNNY,Sunny,Sonnig
+WEATHER_HEATWAVE,Heatwave,Hitzewelle
+UPGRADE_HELPER_NAME,Helper,Helfer
+UPGRADE_HELPER_DESCRIPTION,+0.5 cups per second,"+0,5 Becher pro Sekunde"
+UPGRADE_JUICER_NAME,Juicer,Saftpresse
+UPGRADE_JUICER_DESCRIPTION,+3 cups per second,+3 Becher pro Sekunde
+UPGRADE_COOLER_NAME,Cooler,Kühlbox
+UPGRADE_COOLER_DESCRIPTION,+15 cups per second,+15 Becher pro Sekunde
+UPGRADE_DISPENSER_NAME,Dispenser,Zapfanlage
+UPGRADE_DISPENSER_DESCRIPTION,+80 cups per second,+80 Becher pro Sekunde
+UPGRADE_ROBOT_NAME,Lemon Robot,Zitronenroboter
+UPGRADE_ROBOT_DESCRIPTION,+450 cups per second,+450 Becher pro Sekunde
+UPGRADE_HANDS_NAME,Quick Hands,Flinke Hände
+UPGRADE_HANDS_DESCRIPTION,More cups per click,Mehr Becher pro Klick
+UPGRADE_RECIPE_NAME,Secret Recipe,Geheimrezept
+UPGRADE_RECIPE_DESCRIPTION,+25 % of the base price per cup,+25 % des Grundpreises pro Becher
+UPGRADE_ADVERTISING_NAME,Advertising,Werbung
+UPGRADE_ADVERTISING_DESCRIPTION,+10 % demand,+10 % Nachfrage
+UPGRADE_PARASOL_NAME,Parasol,Sonnenschirm
+UPGRADE_PARASOL_DESCRIPTION,Rain and clouds hurt sales less,Regen und Wolken schaden weniger
+RESULT_TITLE,30 days are over!,30 Tage sind um!
+RESULT_MONEY,"Your profit: {money}","Dein Gewinn: {money}"
+RESULT_CUPS,"Cups sold: {cups}","Verkaufte Becher: {cups}"
+RESULT_BEST_DAY,"Best day: {money}","Bester Tag: {money}"
+RESULT_NEW_RECORD,New record!,Neuer Rekord!
+RESULT_NEXT_MEDAL,"Next medal at {money}","Nächste Medaille ab {money}"
+RESULT_PLAY_AGAIN,Play again,Nochmal spielen
+RESULT_MAIN_MENU,Main menu,Hauptmenü
+MEDAL_NONE,No medal yet,Noch keine Medaille
+MEDAL_BRONZE,Bronze medal,Bronzemedaille
+MEDAL_SILVER,Silver medal,Silbermedaille
+MEDAL_GOLD,Gold medal,Goldmedaille
